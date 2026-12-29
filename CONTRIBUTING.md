@@ -42,7 +42,7 @@ When merging a co-authored PR, prefer a regular merge commit (or keep all `Co-au
 
 ### 4. Documentation & Privacy
 
-- Public repositories follow a bilingual **English (top) + Turkish (bottom)** README layout with jump links.
+- Public repositories provide bilingual English and Turkish documentation — either as paired `README.md` (English) + `README.tr.md` (Turkish) pages with top language-switch links, or a single bilingual README with jump links.
 - Never commit API keys, credentials, private student data, or internal/unpublished competition designs to public repositories.
 - When adding RTL or hardware designs, include simulation steps or testbench results so other members can reproduce your work.
 
@@ -86,6 +86,6 @@ Ortak yazarlı bir PR'ı birleştirirken GitHub'ın tüm katkıcıları doğru e
 
 ### 4. Dokümantasyon ve Gizlilik
 
-- Açık (public) depolarda README dosyaları **üstte İngilizce, altta Türkçe** ve üstte geçiş bağlantıları olacak şekilde hazırlanır.
+- Açık (public) depolarda dokümantasyon İngilizce ve Türkçe olarak sunulur — üstte dil geçiş bağlantılı ayrı `README.md` (İngilizce) + `README.tr.md` (Türkçe) sayfaları veya geçiş bağlantılı tek dosya düzeni kullanılabilir.
 - Açık depolara şifre, API anahtarı, kişisel öğrenci verisi veya gizli/yayınlanmamış yarışma tasarımları eklemeyin.
 - RTL veya donanım tasarımı eklerken diğer üyelerin tekrar çalıştırabilmesi için simülasyon adımlarını veya testbench sonuçlarını ekleyin.

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="236" viewBox="0 0 420 236" fill="none" role="img" aria-label="SUBU ASIC Labs 03-04: Hardware Security, Cryptography and Digital Signal and Image Processing">
+  <defs>
+    <linearGradient id="bgSec" x1="0" y1="0" x2="420" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111626"/>
+    </linearGradient>
+    <linearGradient id="barIndigo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="barSky" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .pipe-sweep { animation: secSweep 3.4s ease-in-out infinite; }
+    .bar-breathe { animation: secBreathe 3.0s ease-in-out infinite; }
+    @keyframes secSweep {
+      0%, 100% { transform: translateX(0px); opacity: 0.35; }
+      50% { transform: translateX(124px); opacity: 0.95; }
+    }
+    @keyframes secBreathe {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.68; }
+    }
+  </style>
+
+  <rect width="420" height="236" rx="12" fill="url(#bgSec)"/>
+  <rect x="0.75" y="0.75" width="418.5" height="234.5" rx="11.5" stroke="#21262D" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="22" y="34" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">HW Security, DSP &amp; Vision</text>
+  <text x="398" y="33" text-anchor="end" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Labs 03–04</text>
+  <text x="22" y="54" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Crypto cores, key management &amp; image pipelines</text>
+
+  <!-- 4 Pipeline Rows -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    <!-- Row 1: Crypto Cores -->
+    <text x="22" y="88" fill="#CBD5E1" font-weight="600">Crypto</text>
+    <rect x="86" y="77" width="186" height="13" rx="4" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+    <rect class="bar-breathe" x="87" y="78" width="154" height="11" rx="3" fill="url(#barIndigo)"/>
+    <text x="398" y="88" text-anchor="end" fill="#A5B4FC" font-weight="600">AES · PQC · Hash</text>
+
+    <!-- Row 2: Key / RNG -->
+    <text x="22" y="116" fill="#CBD5E1" font-weight="600">Key/RNG</text>
+    <rect x="86" y="105" width="186" height="13" rx="4" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+    <rect x="87" y="106" width="128" height="11" rx="3" fill="url(#barSky)"/>
+    <text x="398" y="116" text-anchor="end" fill="#7DD3FC" font-weight="600">TRNG · Key Mgmt</text>
+
+    <!-- Row 3: DSP Kernels -->
+    <text x="22" y="144" fill="#CBD5E1" font-weight="600">DSP</text>
+    <rect x="86" y="133" width="186" height="13" rx="4" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+    <rect x="87" y="134" width="142" height="11" rx="3" fill="#2DD4BF"/>
+    <text x="398" y="144" text-anchor="end" fill="#2DD4BF" font-weight="600">Filter · Kernels</text>
+
+    <!-- Row 4: Image Pipeline -->
+    <text x="22" y="172" fill="#CBD5E1" font-weight="600">Vision</text>
+    <rect x="86" y="161" width="186" height="13" rx="4" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+    <rect x="87" y="162" width="184" height="11" rx="3" fill="#10B981" fill-opacity="0.22"/>
+    <rect class="pipe-sweep" x="88" y="162" width="58" height="11" rx="3" fill="#10B981"/>
+    <text x="398" y="172" text-anchor="end" fill="#10B981" font-weight="600">Image Pipeline</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="22" y1="196" x2="398" y2="196" stroke="#21262D" stroke-width="1"/>
+  <text x="22" y="216" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">HW Security &amp; Crypto · Signal &amp; Image</text>
+  <text x="398" y="216" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">HW Cores</text>
+</svg>

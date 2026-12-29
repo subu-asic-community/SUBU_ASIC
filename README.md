@@ -1,97 +1,75 @@
-<div align="center">
+<a id="top"></a>
 
-# SUBU ASIC
+<p align="center">
+  <a href="#top"><img src="assets/hero.svg" width="100%" alt="SUBU ASIC — Chip Design and Edge AI Community at Sakarya University of Applied Sciences"></a>
+</p>
 
-**Chip Design & Edge AI Community · Sakarya University of Applied Sciences**
+<p align="center">
+  <a href="./README.tr.md"><img src="https://img.shields.io/badge/Language-T%C3%BCrk%C3%A7e-0D1117?style=flat&labelColor=161B22&color=0D9488" alt="Türkçe README"></a>
+  <a href="https://www.subuasic.org/"><img src="https://img.shields.io/badge/Website-subuasic.org-0D1117?style=flat&labelColor=161B22&color=0284C7" alt="SUBU ASIC Website"></a>
+  <a href="https://github.com/subu-asic-community"><img src="https://img.shields.io/badge/Org-subu--asic--community-0D1117?style=flat&labelColor=161B22&color=4F46E5" alt="GitHub Organization"></a>
+  <a href="./SUBU_ASIC_Genel_Kilavuz.pdf"><img src="https://img.shields.io/badge/Handbook-PDF%20(TR)-0D1117?style=flat&labelColor=161B22&color=334155" alt="Community Handbook PDF"></a>
+  <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/Workflow-Contributing-0D1117?style=flat&labelColor=161B22&color=334155" alt="Contributing Guide"></a>
+</p>
 
-[English](#english) · [Türkçe](#türkçe) · [Website](https://www.subuasic.org/) · [Handbook (PDF)](./SUBU_ASIC_Genel_Kilavuz.pdf) · [Contributing](./CONTRIBUTING.md)
-
-</div>
+**SUBU ASIC** is a student-run hardware engineering community founded in 2022 at **Sakarya University of Applied Sciences (SUBU)** and advised by **Assoc. Prof. Dr. Serkan Dereli**. Teams take projects from RTL design and verification to technical documentation, working FPGA prototypes, and competition or R&D deliverables, while experienced members mentor incoming cohorts so engineering knowledge stays inside the organization.
 
 ---
 
-## English
+## SUBU ASIC Labs
 
-### About
+<sub>Work is structured into eight technical units across four core domains, producing internal trainings, research notes, and reference hardware designs.</sub>
 
-SUBU ASIC is a student-run hardware engineering community founded in 2022 at Sakarya University of Applied Sciences (SUBU), advised by Assoc. Prof. Dr. Serkan Dereli. We focus on digital design, FPGA prototyping, RISC-V processor architectures, hardware security, and edge AI acceleration.
+<p align="center">
+  <a href="#labs-overview"><img src="assets/card_lab_arch.svg" width="48%" alt="Labs 01-02: Computer Architecture, SoC and Communication Interfaces"></a>
+  <a href="#labs-overview"><img src="assets/card_lab_security_dsp.svg" width="48%" alt="Labs 03-04: Hardware Security, Cryptography and Digital Signal and Image Processing"></a>
+</p>
+<p align="center">
+  <a href="#labs-overview"><img src="assets/card_lab_ai_embedded.svg" width="48%" alt="Labs 05-06: Edge AI Hardware Acceleration and Embedded Systems Integration"></a>
+  <a href="#labs-overview"><img src="assets/card_lab_verif_asic.svg" width="48%" alt="Labs 07-08: Design Verification, Reliability and ASIC EDA Technologies"></a>
+</p>
 
-Rather than stopping at coursework, teams take concepts from RTL design and verification to technical documentation, working FPGA prototypes, and competition or R&D deliverables. Experienced members mentor incoming cohorts so engineering knowledge stays inside the organization.
-
-- **Website:** [subuasic.org](https://www.subuasic.org/)
-- **General Handbook:** [SUBU_ASIC_Genel_Kilavuz.pdf](./SUBU_ASIC_Genel_Kilavuz.pdf) (Turkish)
-
-### SUBU ASIC Labs
-
-Work is organized into eight technical units that prepare internal trainings, research notes, and reference hardware designs:
+<a id="labs-overview"></a>
 
 | Technical Unit | Focus Areas |
 | :--- | :--- |
-| Computer Architecture & SoC | RISC-V processor architectures, memory hierarchies, buses, SoC integration |
-| Communication & Interface Technologies | UART, SPI, I2C, and CAN controllers; hardware peripheral interfaces |
-| Hardware Security & Cryptography | Cryptographic hardware cores, key management, random number generation |
-| Digital Signal & Image Processing | Hardware filtering, image pipelines, and DSP algorithm implementation |
-| Edge AI & Hardware Acceleration | Neural network compute units and accelerators for resource-constrained devices |
-| Embedded Systems & System Integration | Microcontrollers, firmware, and hardware/software co-design |
-| Design Verification & Reliability | Testbench architecture, verification scenarios, and reliability checks |
-| ASIC Design & EDA Technologies | RTL synthesis, timing analysis, physical design, and ASIC toolflows |
+| **Computer Architecture & SoC** | RISC-V processor architectures, memory hierarchies, buses, SoC integration |
+| **Communication & Interface Technologies** | UART, SPI, I2C, and CAN controllers; hardware peripheral interfaces |
+| **Hardware Security & Cryptography** | Cryptographic hardware cores, key management, random number generation |
+| **Digital Signal & Image Processing** | Hardware filtering, image pipelines, and DSP algorithm implementation |
+| **Edge AI & Hardware Acceleration** | Neural network compute units and accelerators for resource-constrained devices |
+| **Embedded Systems & System Integration** | Microcontrollers, bare-metal firmware, and hardware/software co-design |
+| **Design Verification & Reliability** | Testbench architecture, verification scenarios, and reliability checks |
+| **ASIC Design & EDA Technologies** | RTL synthesis, timing analysis, physical design, and ASIC toolflows |
 
-### Track Record & Industry Collaboration
+---
+
+## Track Record & Industry Collaboration
+
+<p align="center">
+  <a href="https://www.subuasic.org/"><img src="assets/card_milestones_ecosystem.svg" width="100%" alt="TEKNOFEST Chip Design Track Record 2023-2025 and Industry R&D Ecosystem"></a>
+</p>
 
 - **TEKNOFEST Chip Design Competition:**
-  - `2023` — **SUBU VLSI** (Digital Image Processing): 3rd place Honorable Mention
+  - `2023` — **SUBU VLSI** (Digital Image Processing): 3rd Place Honorable Mention
   - `2024` — **AREN** (Microcontroller Design): 4th in Türkiye & Honorable Mention
   - `2025` — **BITWAVES** (Microcontroller Design): Türkiye Finalist
 - **Industry & R&D:** Summer internships and technical collaborations with **YONGATEK**, **KUANTEK**, and **ISERA** (founded by community alumni), alongside research participation in a **TÜBİTAK 1505** project with **GES Teknik**.
 
-### Repository Contents
+---
+
+## Repository Contents
 
 | Path | Description |
 | :--- | :--- |
-| `README.md` | Community overview, lab structure, and public references (EN / TR) |
-| `SUBU_ASIC_Genel_Kilavuz.pdf` | General operations, vision, and mentorship handbook |
-| `CONTRIBUTING.md` | Branching, commit, pull request, and documentation standards |
+| [`README.md`](./README.md) | Community overview, lab structure, and public references (English) |
+| [`README.tr.md`](./README.tr.md) | Community overview, lab structure, and public references (Turkish) |
+| [`SUBU_ASIC_Genel_Kilavuz.pdf`](./SUBU_ASIC_Genel_Kilavuz.pdf) | General operations, vision, and mentorship handbook (Turkish) |
+| [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Branching, commit, Pull Request, and documentation workflow |
+| [`assets/`](./assets) | Shared animated SVG header and technical overview cards |
 
 ---
 
-## Türkçe
+## Toolchain & Focus Areas
 
-### Hakkımızda
-
-SUBU ASIC, 2022 yılında Sakarya Uygulamalı Bilimler Üniversitesi bünyesinde Doç. Dr. Serkan Dereli danışmanlığında kurulan proje odaklı bir donanım mühendisliği topluluğudur. Sayısal tasarım, FPGA prototipleme, RISC-V işlemci mimarileri, donanım güvenliği ve uçta yapay zekâ hızlandırma alanlarında çalışıyoruz.
-
-Hedefimiz, teorik bilgiyi çalışan RTL tasarımlarına, doğrulanmış donanım prototiplerine, teknik raporlara ve yarışma veya Ar-Ge çıktılarına dönüştürmektir. Yetişen her üye bir sonraki dönemin mentörü olarak topluluğun teknik birikimini aktarır.
-
-- **Web Sitesi:** [subuasic.org](https://www.subuasic.org/)
-- **Genel Kılavuz:** [SUBU_ASIC_Genel_Kilavuz.pdf](./SUBU_ASIC_Genel_Kilavuz.pdf)
-
-### SUBU ASIC Labs
-
-Teknik çalışmalar, eğitim ve proje üretimini sürdürülebilir kılmak için sekiz alt birim halinde yürütülür:
-
-| Teknik Birim | Çalışma Alanları |
-| :--- | :--- |
-| Bilgisayar Mimarisi ve SoC | RISC-V işlemci mimarileri, bellek sistemleri, veri yolları ve SoC tasarımı |
-| Haberleşme ve Arayüz Teknolojileri | UART, SPI, I2C ve CAN kontrolcüleri, donanım çevre birimi arayüzleri |
-| Donanım Güvenliği ve Kriptografi | Kriptografik donanım çekirdekleri, güvenli anahtar yönetimi ve rastgele sayı üretimi |
-| Sayısal Sinyal ve Görüntü İşleme | Filtreleme, görüntü işleme boru hatları ve sayısal algoritmaların donanım gerçeklemesi |
-| Uçta Yapay Zekâ ve Donanım Hızlandırma | Kaynak kısıtlı sistemlerde yapay zekâ, hesaplama birimleri ve donanım hızlandırıcıları |
-| Gömülü Sistemler ve Sistem Entegrasyonu | Mikrodenetleyiciler, gömülü yazılım ve donanım-yazılım bütünleştirmesi |
-| Tasarım Doğrulama ve Güvenilirlik | Testbench tasarımı, doğrulama senaryoları ve güvenilirlik yöntemleri |
-| ASIC Tasarımı ve EDA Teknolojileri | RTL sentezi, zamanlama analizi, fiziksel tasarım ve ASIC tasarım akışı |
-
-### Yarışma ve Sektör İş Birlikleri
-
-- **TEKNOFEST Çip Tasarım Yarışması:**
-  - `2023` — **SUBU VLSI** (Sayısal Görüntü İşleme): Mansiyon üçüncülüğü
-  - `2024` — **AREN** (Mikrodenetleyici Tasarımı): Türkiye dördüncülüğü ve mansiyon ödülü
-  - `2025` — **BITWAVES** (Mikrodenetleyici Tasarımı): Türkiye finalisti
-- **Sektör ve Ar-Ge:** **YONGATEK**, **KUANTEK** ve topluluk mezunlarımızın kurduğu **ISERA** ile staj ve teknik eğitim çalışmaları; **GES Teknik** iş birliğiyle yürütülen **TÜBİTAK 1505** projesinde araştırma ekibi katılımı.
-
-### Depo İçeriği
-
-| Yol | Açıklama |
-| :--- | :--- |
-| `README.md` | Topluluk tanıtımı, birim yapısı ve temel bağlantılar (EN / TR) |
-| `SUBU_ASIC_Genel_Kilavuz.pdf` | Genel işleyiş, vizyon ve mentörlük kılavuzu |
-| `CONTRIBUTING.md` | Dal (branch), commit, Pull Request ve dokümantasyon kuralları |
+`Verilog` · `SystemVerilog` · `RISC-V` · `FPGA` · `ASIC / EDA` · `Hardware Security` · `DSP` · `Edge AI` · `Embedded C`
