@@ -85,7 +85,7 @@ Teknik çalışmalar, eğitim ve proje üretimini sürdürülebilir kılmak içi
 - **TEKNOFEST Çip Tasarım Yarışması:**
   - `2023` — **SUBU VLSI** (Sayısal Görüntü İşleme): Mansiyon üçüncülüğü
   - `2024` — **AREN** (Mikrodenetleyici Tasarımı): Türkiye dördüncülüğü ve mansiyon ödülü
-  - `2025` — **BİTWAVES** (Mikrodenetleyici Tasarımı): Türkiye finalisti
+  - `2025` — **BITWAVES** (Mikrodenetleyici Tasarımı): Türkiye finalisti
 - **Sektör ve Ar-Ge:** **YONGATEK**, **KUANTEK** ve topluluk mezunlarımızın kurduğu **ISERA** ile staj ve teknik eğitim çalışmaları; **GES Teknik** iş birliğiyle yürütülen **TÜBİTAK 1505** projesinde araştırma ekibi katılımı.
 
 ### Depo İçeriği
