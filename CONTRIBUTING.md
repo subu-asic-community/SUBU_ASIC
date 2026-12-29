@@ -34,6 +34,7 @@ When two or more members work on a change together, credit every contributor wit
 ```text
 docs(repo): update onboarding guide
 
+
 Co-authored-by: Name <id+username@users.noreply.github.com>
 ```
 
@@ -76,6 +77,7 @@ Bir değişiklik üzerinde birden fazla üye birlikte çalıştıysa, commit mes
 
 ```text
 docs(repo): baslangic rehberi guncellendi
+
 
 Co-authored-by: Ad <id+kullaniciadi@users.noreply.github.com>
 ```
