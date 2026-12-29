@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="236" viewBox="0 0 420 236" fill="none" role="img" aria-label="SUBU ASIC Labs 01-02: Computer Architecture, SoC and Communication Interfaces">
+  <defs>
+    <linearGradient id="bgArch" x1="0" y1="0" x2="420" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#0F1624"/>
+    </linearGradient>
+    <marker id="arrowSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+  </defs>
+
+  <style>
+    .bus-flow { stroke-dasharray: 8 6; animation: archFlow 2.0s linear infinite; }
+    .sync-rail { stroke-dasharray: 6 5; animation: railFlow 3.4s linear infinite; }
+    .pkt { animation: pktMove 2.2s ease-in-out infinite; }
+    @keyframes archFlow {
+      from { stroke-dashoffset: 28; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes railFlow {
+      from { stroke-dashoffset: 22; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes pktMove {
+      0% { transform: translateX(0px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(82px); opacity: 0; }
+    }
+  </style>
+
+  <rect width="420" height="236" rx="12" fill="url(#bgArch)"/>
+  <rect x="0.75" y="0.75" width="418.5" height="234.5" rx="11.5" stroke="#21262D" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="22" y="34" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Architecture, SoC &amp; I/O</text>
+  <text x="398" y="33" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Labs 01–02</text>
+  <text x="22" y="54" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">RISC-V cores, bus fabrics &amp; peripheral controllers</text>
+
+  <!-- Left Core: RISC-V SoC -->
+  <rect x="22" y="74" width="118" height="76" rx="8" fill="#111827" stroke="#818CF8" stroke-width="1.4"/>
+  <text x="81" y="99" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">RISC-V Core</text>
+  <text x="81" y="118" text-anchor="middle" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">RV32I · Pipe</text>
+  <text x="81" y="135" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Memory &amp; SoC</text>
+
+  <!-- Animated Bus Channel -->
+  <line x1="140" y1="112" x2="234" y2="112" stroke="#1E3A5F" stroke-width="3"/>
+  <line class="bus-flow" x1="140" y1="112" x2="234" y2="112" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowSky)"/>
+  <circle class="pkt" cx="148" cy="112" r="3.4" fill="#7DD3FC"/>
+  <rect x="151" y="86" width="76" height="18" rx="4" fill="#0B1322" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="189" y="98.5" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">AXI / APB</text>
+  <text x="189" y="131" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">SoC Bus</text>
+
+  <!-- Right 2x2 Peripheral Grid -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+    <rect x="240" y="74" width="74" height="33" rx="6" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+    <text x="277" y="94.5" text-anchor="middle" fill="#E2E8F0">UART</text>
+
+    <rect x="324" y="74" width="74" height="33" rx="6" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+    <text x="361" y="94.5" text-anchor="middle" fill="#7DD3FC">SPI</text>
+
+    <rect x="240" y="117" width="74" height="33" rx="6" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+    <text x="277" y="137.5" text-anchor="middle" fill="#99F6E4">I2C</text>
+
+    <rect x="324" y="117" width="74" height="33" rx="6" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+    <text x="361" y="137.5" text-anchor="middle" fill="#C7D2FE">CAN</text>
+  </g>
+
+  <!-- Bottom Sync Rail -->
+  <path class="sync-rail" d="M 81 150 V 172 H 319 V 150" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.3" fill="none"/>
+  <rect x="112" y="162" width="196" height="19" rx="4" fill="#0D1117" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="210" y="175" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">FPGA · Peripheral Integration</text>
+
+  <!-- Footer -->
+  <line x1="22" y1="196" x2="398" y2="196" stroke="#21262D" stroke-width="1"/>
+  <text x="22" y="216" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Computer Arch &amp; SoC · Comm &amp; Interfaces</text>
+  <text x="398" y="216" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">RTL</text>
+</svg>

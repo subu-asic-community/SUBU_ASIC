@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="236" viewBox="0 0 420 236" fill="none" role="img" aria-label="SUBU ASIC Labs 07-08: Design Verification, Reliability and ASIC EDA Technologies">
+  <defs>
+    <linearGradient id="bgVerif" x1="0" y1="0" x2="420" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#0C171B"/>
+    </linearGradient>
+    <marker id="arrowMint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10B981"/>
+    </marker>
+  </defs>
+
+  <style>
+    .eda-edge { stroke-dasharray: 5 4; animation: edaFlow 1.8s linear infinite; }
+    .eda-sweep { animation: edaScan 3.2s ease-in-out infinite; }
+    .eda-dot { animation: edaPulse 2.2s ease-in-out infinite; }
+    @keyframes edaFlow {
+      from { stroke-dashoffset: 18; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes edaScan {
+      0%, 100% { transform: translateX(0px); opacity: 0.4; }
+      50% { transform: translateX(52px); opacity: 1; }
+    }
+    @keyframes edaPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+  </style>
+
+  <rect width="420" height="236" rx="12" fill="url(#bgVerif)"/>
+  <rect x="0.75" y="0.75" width="418.5" height="234.5" rx="11.5" stroke="#21262D" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="22" y="34" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Verification &amp; ASIC / EDA</text>
+  <text x="398" y="33" text-anchor="end" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">Labs 07–08</text>
+  <text x="22" y="54" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Testbenches, RTL synthesis, timing &amp; physical flow</text>
+
+  <!-- 4-Stage RTL-to-GDS Flow -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <!-- Connectors -->
+    <line class="eda-edge" x1="102" y1="103" x2="118" y2="103" stroke="#10B981" stroke-width="1.6" marker-end="url(#arrowMint)"/>
+    <line class="eda-edge" x1="200" y1="103" x2="216" y2="103" stroke="#10B981" stroke-width="1.6" marker-end="url(#arrowMint)"/>
+    <line class="eda-edge" x1="298" y1="103" x2="314" y2="103" stroke="#10B981" stroke-width="1.6" marker-end="url(#arrowMint)"/>
+
+    <!-- Stage 1 -->
+    <rect x="22" y="76" width="80" height="54" rx="7" fill="#111827" stroke="#38BDF8" stroke-width="1.3"/>
+    <text x="62" y="99" text-anchor="middle" fill="#F8FAFC" font-size="11.5" font-weight="700">RTL</text>
+    <text x="62" y="116" text-anchor="middle" fill="#7DD3FC" font-size="9">Verilog/SV</text>
+
+    <!-- Stage 2 -->
+    <rect x="120" y="76" width="80" height="54" rx="7" fill="#111827" stroke="#818CF8" stroke-width="1.3"/>
+    <text x="160" y="99" text-anchor="middle" fill="#F8FAFC" font-size="11.5" font-weight="700">Verify</text>
+    <text x="160" y="116" text-anchor="middle" fill="#C7D2FE" font-size="9">Testbench</text>
+
+    <!-- Stage 3 -->
+    <rect x="218" y="76" width="80" height="54" rx="7" fill="#111827" stroke="#2DD4BF" stroke-width="1.3"/>
+    <text x="258" y="99" text-anchor="middle" fill="#F8FAFC" font-size="11.5" font-weight="700">Synth</text>
+    <text x="258" y="116" text-anchor="middle" fill="#99F6E4" font-size="9">STA · Gate</text>
+
+    <!-- Stage 4 -->
+    <rect x="316" y="76" width="82" height="54" rx="7" fill="#111827" stroke="#10B981" stroke-width="1.3"/>
+    <text x="357" y="99" text-anchor="middle" fill="#F8FAFC" font-size="11.5" font-weight="700">Physical</text>
+    <text x="357" y="116" text-anchor="middle" fill="#6EE7B7" font-size="9">PnR · EDA</text>
+  </g>
+
+  <!-- Bottom Verification / Timing Status Strip -->
+  <rect x="22" y="148" width="376" height="32" rx="7" fill="#0B1419" stroke="#1E293B" stroke-width="1.1"/>
+  <circle class="eda-dot" cx="38" cy="164" r="3.6" fill="#10B981"/>
+  <text x="50" y="168" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">TIMING CLOSURE · RELIABILITY</text>
+
+  <rect x="248" y="159" width="86" height="10" rx="3" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+  <rect x="249" y="160" width="84" height="8" rx="2.5" fill="#10B981" fill-opacity="0.22"/>
+  <rect class="eda-sweep" x="250" y="160" width="32" height="8" rx="2.5" fill="#10B981"/>
+  <text x="386" y="168" text-anchor="end" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PASS</text>
+
+  <!-- Footer -->
+  <line x1="22" y1="196" x2="398" y2="196" stroke="#21262D" stroke-width="1"/>
+  <text x="22" y="216" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Design Verification · ASIC &amp; EDA</text>
+  <text x="398" y="216" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">RTL→GDS</text>
+</svg>
